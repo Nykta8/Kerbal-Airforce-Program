@@ -1,4 +1,4 @@
-KERBAL AIRFORCE PROGRAM 1.0
+KERBAL AIRFORCE PROGRAM 1.1
 by Nykta
 For Kerbal Space Program 1.12.5
 
@@ -54,6 +54,14 @@ WEAPONS (BDArmory Plus)
   For the AIM-9X on the doors set "In Custom Cargo Bay" to AG8 in the menu of the missile.
 - The AIM-120D opens the bay by itself when you select it.
 - Both aircraft are hard to see on radar while everything is closed. Open bays, gear and the air brake make them visible.
+
+
+WHAT'S NEW IN 1.1
+-----------------
+- K-22 and YK-23: redrawn skin textures with clean, even panel lines and softer shading.
+- K-22: cleaner camouflage borders, sharper markings.
+- YK-23: canopy glass and frame now match the K-22, thinner frame between the two glass sections.
+Craft files from 1.0 keep working.
 
 
 CREDITS AND LICENSES
