@@ -1,0 +1,19 @@
+ [#40e0ffff]STORES / DOORS    [#ffffffff] YK-23       {0:000}$&$HEADING
+
+ BAY DOORS                   GEAR
+ {0:"[#40ff70ff]OPEN[#ffffffff]";"";"[#80a090ff]CLSD[#ffffffff]"}                        {1:"[#40ff70ff]DOWN[#ffffffff]";"";"[#80a090ff]UP  [#ffffffff]"}$&$AGSTATE8 GEAR
+
+
+
+
+
+
+
+
+
+ LIGHTS                      BRAKE
+ {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}                         {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$LIGHTS BRAKES
+
+ [#80a090ff]SAS[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}                     [#80a090ff]RCS[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$SAS RCS
+ [#80a090ff]MASS[#ffffffff] {0:0.00}t  [#80a090ff]FUEL[#ffffffff] {1:P0}  [#80a090ff]G[#ffffffff] {2:0.0}$&$MASSWET SYSR_LIQUIDFUELPERCENT GFORCE
+ [#80a090ff]MET[#ffffffff]  {0:METhh:mm:ss}   {1}$&$METSECS SITUATION

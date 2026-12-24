@@ -1,0 +1,8 @@
+ [#40e0ffff]FLIGHT TEST DATA[#ffffffff]
+ [#80a090ff]MACH [#ffffffff]{0,6:0.00}     [#80a090ff]TAS  [#ffffffff]{1,6:0} m/s$&$SURFSPEEDMACH SURFSPEED
+ [#80a090ff]AOA  [#ffffffff]{0,6:0.0}     [#80a090ff]SLIP [#ffffffff]{1,6:0.0}    $&$ANGLEOFATTACK SIDESLIP
+ [#80a090ff]G    [#ffffffff]{0,6:0.00}     [#80a090ff]Q    [#ffffffff]{1,6:0.0} kPa$&$GFORCE DYNAMICPRESSURE
+ [#80a090ff]PTCH [#ffffffff]{0,6:0.0}     [#80a090ff]ROLL [#ffffffff]{1,6:0.0}    $&$PITCH ROLL
+ [#80a090ff]STKP [#ffffffff]{0,6:0.00}     [#80a090ff]STKR [#ffffffff]{1,6:0.00}    $&$STICKPITCH STICKROLL
+ [#80a090ff]HOT[#ffffffff]   {0:0}° / {1:0}°$&$HOTTESTPARTTEMP HOTTESTPARTMAXTEMP
+  {0}$&$HOTTESTPARTNAME

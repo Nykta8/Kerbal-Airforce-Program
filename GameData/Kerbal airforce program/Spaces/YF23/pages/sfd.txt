@@ -1,0 +1,18 @@
+ [#40e0ffff]STBY FLIGHT[#ffffffff]
+
+ [#80a090ff]SPEED  m/s[#ffffffff]
+  [#40ff70ff]{0,8:0}[#ffffffff]$&$SURFSPEED
+ [#80a090ff]MACH[#ffffffff]
+  {0,8:0.00}$&$SURFSPEEDMACH
+ [#80a090ff]ALT  m[#ffffffff]
+  [#40ff70ff]{0,8:0}[#ffffffff]$&$ALTITUDE
+ [#80a090ff]RADAR ALT[#ffffffff]
+  {0,8:0}$&$RADARALTOCEAN
+ [#80a090ff]VERT  m/s[#ffffffff]
+  {0,8:0}$&$VERTSPEED
+ [#80a090ff]HEADING[#ffffffff]
+       {0:000}$&$HEADING
+
+ [#80a090ff]AOA[#ffffffff]   {0,6:0.0}$&$ANGLEOFATTACK
+ [#80a090ff]G[#ffffffff]     {0,6:0.0}$&$GFORCE
+ [#80a090ff]FUEL[#ffffffff]  {0,6:P0}$&$SYSR_LIQUIDFUELPERCENT

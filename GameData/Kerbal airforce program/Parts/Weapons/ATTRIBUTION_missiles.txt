@@ -1,0 +1,8 @@
+Missile models and textures in the folders AIM-120D and AIM-9X
+--------------------------------------------------------------
+Original work: AIM-120D and AIM-9X from the KerbalField mod (KSP), by BahamutoD & Kerwis.
+Licence:       Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), full text in LICENSE_missiles.txt
+               https://creativecommons.org/licenses/by-sa/4.0/
+Changes:       files renamed, the texture name inside the .mu files changed accordingly; the part config is new
+               (scale 0.65 / 0.60, mass, motor, guidance, ranges).
+These model and texture files stay under CC BY-SA 4.0. Keep this file and the licence when you share the mod.

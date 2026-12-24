@@ -1,0 +1,6 @@
+ [#40e0ffff]WEAPONS           [#ffffffff]  K-22       {0:000}$&$HEADING
+
+
+  Weapon pages need
+  BDArmory and
+  BDArmoryCommandRPM

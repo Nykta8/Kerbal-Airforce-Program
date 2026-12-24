@@ -1,0 +1,7 @@
+# keep every file byte for byte as in the release
+* -text
+*.mu binary
+*.dds binary
+*.dll binary
+*.png binary
+*.jpg binary

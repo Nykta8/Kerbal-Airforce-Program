@@ -1,0 +1,2 @@
+ [#40e0ffff]CAMERA            [#ffffffff] YK-23       {0:000}$&$HEADING
+

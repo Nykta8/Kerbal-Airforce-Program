@@ -1,0 +1,18 @@
+ [#40e0ffff]NAVIGATION        [#ffffffff]  K-22       {0:000}$&$HEADING
+
+  {0:DMSdd+mm+ss+N}  {1:DMSdd+mm+ss+E}$&$LATITUDE LONGITUDE
+
+
+
+
+
+
+
+
+
+
+
+  [#80a090ff]BIOME[#ffffffff] {0}$&$BIOMENAME
+  [#80a090ff]TGT[#ffffffff]   {0}$&$TARGETNAME
+  [#80a090ff]DIST[#ffffffff]  {1:SIP_7.2;"";""}{0:"m";"---";"m"}   [#80a090ff]REL SPD[#ffffffff] {2:0;"";""}{0:" m/s";"---";" m/s"}$&$TARGETEXISTS TARGETDISTANCE APPROACHSPEED
+  [#80a090ff]GS[#ffffffff] {0,5:0} m/s   [#80a090ff]TAS[#ffffffff] {1,5:0} m/s$&$HORZVELOCITY SURFSPEED

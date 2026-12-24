@@ -1,0 +1,16 @@
+
+                 [@x8][@y-2] {0:000} $&$HEADING
+
+
+
+
+
+     [@y10]{0,4:0}                     [@x9]{1,5:0} $&$SURFSPEED ALTITUDE
+
+
+    M {0,4:0.00}                    R{1,5:0} $&$SURFSPEEDMACH RADARALTOCEAN
+    G {0,4:0.0}                    V{1,5:0} $&$GFORCE VERTSPEED
+    A {0,4:0.0}      {1,7:"PULL UP";"";""} $&$ANGLEOFATTACK GROUNDPROXIMITYALARM
+    {0,4:"GEAR";"";""}                   {1,9}$&$GEAR TARGETNAME
+     {0,4:"BRK";"";""}                 {2,8:SIP_6.1;"";""}{1:"m";"";"m"} $&$BRAKES TARGETEXISTS TARGETDISTANCE
+     T {0,4:P0}       GUN{3,3:0}   F{1,2:0} C{2,2:0} $&$THROTTLE SYSR_CMFLARE SYSR_CMCHAFF SYSR_20X102AMMO

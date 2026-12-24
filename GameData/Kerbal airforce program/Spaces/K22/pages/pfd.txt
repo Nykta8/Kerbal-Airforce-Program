@@ -1,0 +1,19 @@
+ [#80a090ff]SPD[#ffffffff] [#40ff70ff]{0,-6:0}[#ffffffff]       {1:000}        [#80a090ff]ALT[#ffffffff][#40ff70ff]{2,7:0}[#ffffffff]$&$SURFSPEED HEADING ALTITUDE
+ [#80a090ff]M [#40ff70ff]{0,-6:0.00}[#ffffffff]                     [#80a090ff]R[#40ff70ff]{1,7:0}[#ffffffff] $&$SURFSPEEDMACH RADARALTOCEAN
+
+
+
+
+
+
+
+
+
+
+
+
+ [#80a090ff]AOA[#ffffffff][#40ff70ff]{0,6:0.0}[#ffffffff]                    [#80a090ff]VS[#ffffffff][#40ff70ff]{1,6:0}[#ffffffff] $&$ANGLEOFATTACK VERTSPEED
+ [#80a090ff]G[#ffffffff]  [#40ff70ff]{0,6:0.0}[#ffffffff]                   [#80a090ff]THR[#ffffffff][#40ff70ff]{1,6:P0}[#ffffffff] $&$GFORCE THROTTLE
+
+ GEAR {0:"[#40ff70ff]DN[#ffffffff]";"";"[#80a090ff]UP[#ffffffff]"} BRK {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} SAS {2:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} RCS {3:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$GEAR BRAKES SAS RCS
+ {0:"[#ff5040ff]PULL UP";"";""}   {1:"[#ffd040ff]ENG HEAT";"";""}   {2:"[#ffd040ff]FLAMEOUT";"";""}$&$GROUNDPROXIMITYALARM ENGINEOVERHEATALARM ENGINEFLAMEOUTALARM

@@ -1,0 +1,12 @@
+  [#80a090ff]ACTION GROUPS[#ffffffff]
+
+   [#40e0ffff]1[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}  [#40e0ffff]6[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$AGSTATE1 AGSTATE6
+   [#40e0ffff]2[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}  [#40e0ffff]7[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$AGSTATE2 AGSTATE7
+   [#40e0ffff]3[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}  [#40e0ffff]8[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$AGSTATE3 AGSTATE8
+   [#40e0ffff]4[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}  [#40e0ffff]9[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$AGSTATE4 AGSTATE9
+   [#40e0ffff]5[#ffffffff] {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}  [#40e0ffff]0[#ffffffff] {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$AGSTATE5 AGSTATE0
+
+  [#40e0ffff]8[#ffffffff] MAIN BAY
+  [#40e0ffff]9[#ffffffff] AIR REFUEL
+  [#40e0ffff]7[#ffffffff] FLARES
+  SAS {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} RCS {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$SAS RCS

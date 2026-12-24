@@ -1,0 +1,9 @@
+ [#80a090ff]SPD[#ffffffff]         [#80a090ff]ALT[#ffffffff]
+{0,4:0}         {1,6:0}$&$SURFSPEED ALTITUDE
+
+
+
+
+
+ [#80a090ff]HDG[#ffffffff]          [#80a090ff]VS[#ffffffff]
+ {0:000}         {1,5:0}$&$HEADING VERTSPEED

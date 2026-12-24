@@ -1,0 +1,18 @@
+ [#40e0ffff]DISPLAY SYSTEM    [#ffffffff] YK-23       {0:000}$&$HEADING
+
+
+   [#40e0ffff]TOP[#ffffffff]     PFD  NAV  ORB  TGT  MENU
+   [#40e0ffff]BOTTOM[#ffffffff]  ENG  RSRC SHIP CAM  A/P
+   [#40e0ffff]WPN[#ffffffff]     RADAR  EW  SMS  TGP
+
+   MENU - target selection
+   A/P  - autopilot modes
+   CAM  - NXT / PRV next camera
+   Press a key again for page 2
+
+   [#80a090ff]UPFRONT PANEL[#ffffffff]
+   side keys  - functions on the lines
+   keys 1-0   - action groups
+   8          - weapon bay doors
+
+   Click the test display for page 2

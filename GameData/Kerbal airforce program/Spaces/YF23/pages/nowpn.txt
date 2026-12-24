@@ -1,0 +1,6 @@
+ [#40e0ffff]WEAPONS           [#ffffffff] YK-23       {0:000}$&$HEADING
+
+
+  Weapon pages need
+  BDArmory and
+  BDArmoryCommandRPM

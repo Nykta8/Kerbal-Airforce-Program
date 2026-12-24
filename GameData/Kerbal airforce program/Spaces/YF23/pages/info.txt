@@ -1,0 +1,15 @@
+ [#40e0ffff]VESSEL            [#ffffffff] YK-23       {0:000}$&$HEADING
+
+  {0}$&$NAME
+  {0} / {1}$&$ORBITBODY SITUATION
+
+  [#80a090ff]PILOT[#ffffffff] {0}$&$CREW_0_FULL
+
+  [#80a090ff]UT[#ffffffff]  {0:KDTyy:ddd:hh:mm:ss}$&$UTSECS
+  [#80a090ff]MET[#ffffffff] {0:METyy:ddd:hh:mm:ss}$&$METSECS
+
+  [#80a090ff]TOTAL[#ffffffff] {0:0.00} t  [#80a090ff]DRY[#ffffffff] {1:0.00} t$&$MASSWET MASSDRY
+  [#80a090ff]G[#ffffffff] {0:0.00}  [#80a090ff]ACCEL[#ffffffff] {1:0.0} / {2:0.0}$&$GFORCE ACCEL MAXACCEL
+  [#80a090ff]ATM[#ffffffff] {0:P0}  [#80a090ff]Q[#ffffffff] {1:0.0} kPa$&$ATMOSPHEREDEPTH DYNAMICPRESSURE
+  [#80a090ff]HOTTEST[#ffffffff] {0}$&$HOTTESTPARTNAME
+          {0:0}° / {1:0}°$&$HOTTESTPARTTEMP HOTTESTPARTMAXTEMP

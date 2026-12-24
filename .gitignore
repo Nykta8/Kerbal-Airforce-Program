@@ -1,0 +1,12 @@
+# not part of the release
+@thumbs/
+GameData/Kerbal airforce program/Parts/K22/k22_glass.png
+GameData/Kerbal airforce program/Parts/K22/k22_grey.png
+GameData/Kerbal airforce program/Parts/YF23/yf23_glass1.dds
+GameData/Kerbal airforce program/Parts/YF23/yf23_glass1_emissive.dds
+# archives, Blender backups, system files
+*.zip
+*.blend1
+Thumbs.db
+desktop.ini
+Source/*.dll

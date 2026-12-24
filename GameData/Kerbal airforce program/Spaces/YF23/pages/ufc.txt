@@ -1,0 +1,6 @@
+ GEAR {0:"[#40ff70ff]DN [#ffffffff]";"";"[#80a090ff]UP [#ffffffff]"} BAY  {1:"[#40ff70ff]OPN[#ffffffff]";"";"[#80a090ff]CLS[#ffffffff]"}$&$GEAR AGSTATE8
+ BRK  {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} ENG  {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$BRAKES PLUGIN_JSIInternalRPMButtons:ButtonEnableEnginesState
+ LTS  {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} FINE {1:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"}$&$LIGHTS PRECISIONCONTROL
+ SAS  {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} CLR  {1:"[#40ff70ff]TGT[#ffffffff]";"";"[#80a090ff]---[#ffffffff]"}$&$SAS TARGETEXISTS
+ RCS  {0:"[#40ff70ff]ON [#ffffffff]";"";"[#80a090ff]OFF[#ffffffff]"} SPD  {1:"ORB";"TGT";"SRF"}$&$RCS SPEEDDISPLAYMODE
+ CKPT LT  STG  {0,3:0}$&$STAGE

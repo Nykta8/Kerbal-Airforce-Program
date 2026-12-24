@@ -1,0 +1,18 @@
+ [#40e0ffff]TARGET CAMERA     [#ffffffff]  K-22       {0:000}$&$HEADING
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {0}$&$TARGETNAME
+  {1:SIP_7.2;"";""}{0:"m   CLOSURE ";"NO TARGET";"m   CLOSURE "}{2:0.0}{0:" m/s";"";" m/s"}$&$TARGETEXISTS TARGETDISTANCE APPROACHSPEED

@@ -1,0 +1,15 @@
+ [#40e0ffff]ORBIT             [#ffffffff]  K-22       {0:000}$&$HEADING
+
+  [#80a090ff]BODY[#ffffffff] {0}$&$ORBITBODY
+
+  [#80a090ff]APOAPSIS[#ffffffff]  {0,9:SIP_7.2}m$&$APOAPSIS
+     in {0:METhh:mm:ss}$&$TIMETOAPSECS
+  [#80a090ff]PERIAPSIS[#ffffffff] {0,9:SIP_7.2}m$&$PERIAPSIS
+     in {0:METhh:mm:ss}$&$TIMETOPESECS
+
+  [#80a090ff]INCLINATION[#ffffffff]  {0,7:0.00}°$&$INCLINATION
+  [#80a090ff]ECCENTRICITY[#ffffffff] {0,7:0.000}$&$ECCENTRICITY
+  [#80a090ff]PERIOD[#ffffffff] {0:METhh:mm:ss}$&$ORBPERIODSECS
+  [#80a090ff]SPEED[#ffffffff]  {0:0} m/s$&$ORBTSPEED
+
+  {0:"NODE  dV ";"";""}{1:0;"";""}{0:" m/s";"";""}$&$MNODEEXISTS MNODEDV
