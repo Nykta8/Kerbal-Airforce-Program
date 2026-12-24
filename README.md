@@ -4,7 +4,9 @@
 
 Stockalike, Kerbal-scale replicas of famous jets for **Kerbal Space Program 1.12.5**. Every aircraft is built from just a few parts.
 
-**Download:** [SpaceDock](https://spacedock.info/mod/5025/Kerbal%20Airforce%20Program)
+## [Download the latest version](https://github.com/Nykta8/Kerbal-Airforce-Program/releases/latest)
+
+Take `KerbalAirforceProgram-<version>.zip` from the *Assets* of the release.
 
 ## Aircraft
 
@@ -45,7 +47,7 @@ No DLC needed.
 ## Installation
 
 1. Install the required mods.
-2. Copy `GameData/Kerbal airforce program` into the `GameData` folder of your game. Do not rename the folder: the parts find their textures by this path.
+2. Copy `GameData/Kerbal airforce program` from the release archive into the `GameData` folder of your game. Do not rename the folder: the parts find their textures by this path.
 3. In the editor all parts are in their own category, *Kerbal Airforce Program*, with one group per aircraft.
 
 ## Assembly and controls
