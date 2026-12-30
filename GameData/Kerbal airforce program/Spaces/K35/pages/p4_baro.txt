@@ -1,0 +1,21 @@
+[#50ff50ff]ALT                           [#ffffffff]
+
+ [#9fb0c0ff]ALT      [#50ff50ff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$ALTITUDE
+ [#9fb0c0ff]RADAR    [#ffffffff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$RADARALTOCEAN
+ [#9fb0c0ff]TERRAIN  [#ffffffff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$TERRAINHEIGHT
+ [#9fb0c0ff]VERT     [#ffffffff]{0,8:0.0}[#9fb0c0ff] m/s[#ffffffff]$&$VERTSPEED
+
+ [#9fb0c0ff]PRESSURE [#ffffffff]{0,8:0.0}[#9fb0c0ff] kPa[#ffffffff]$&$ATMPRESSURE
+ [#9fb0c0ff]DENSITY  [#ffffffff]{0,8:0.000}[#ffffffff]$&$ATMDENSITY
+ [#9fb0c0ff]TAS      [#ffffffff]{0,8:0}[#9fb0c0ff] m/s[#ffffffff]$&$SURFSPEED
+
+ {0:"[#ff5a48ff]PULL UP[#ffffffff]";"";"[#50ff50ff]GCAS CLEAR[#ffffffff]"}$&$PLUGIN_KAPAlarm:PullUp
+
+
+
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

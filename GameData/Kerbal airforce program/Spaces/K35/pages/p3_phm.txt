@@ -1,0 +1,21 @@
+[#40e8e0ff]ICAWS       [#50ff50ff]PHM               [#ffffffff]
+
+ {0}$&$NAME
+ {0}$&$SITUATION
+
+ [#9fb0c0ff]MASS   [#ffffffff]{0,7:0.00}[#9fb0c0ff] t[#ffffffff]$&$MASSWET
+ [#9fb0c0ff]DRY    [#ffffffff]{0,7:0.00}[#9fb0c0ff] t[#ffffffff]$&$MASSDRY
+ [#9fb0c0ff]G      [#ffffffff]{0,7:0.0}[#ffffffff]$&$GFORCE
+ [#9fb0c0ff]Q      [#ffffffff]{0,7:0.0}[#9fb0c0ff] kPa[#ffffffff]$&$DYNAMICPRESSURE
+ [#9fb0c0ff]AIR    [#ffffffff]{0,7:0}[#9fb0c0ff]°[#ffffffff]$&$EXTERNALTEMPERATURE
+ [#9fb0c0ff]CKPT   [#ffffffff]{0,7:0}[#9fb0c0ff]°[#ffffffff]$&$PODTEMPERATURE
+ [#9fb0c0ff]MISSILES   [#ffffffff]{0,3:0}[#ffffffff]$&$PLUGIN_KAPHelmet:Missiles
+ [#9fb0c0ff]FLARES     [#ffffffff]{0,3:0}[#ffffffff]$&$SYSR_CMFLARE
+ [#9fb0c0ff]CHAFF      [#ffffffff]{0,3:0}[#ffffffff]$&$SYSR_CMCHAFF
+ [#9fb0c0ff]RADAR SIG[#ffffffff]  {0,7:0.0000;"  ---  "}[#9fb0c0ff] m2[#ffffffff]$&$PLUGIN_KAPHelmet:Rcs
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

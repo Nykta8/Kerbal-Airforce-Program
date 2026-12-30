@@ -1,0 +1,21 @@
+[#40e8e0ff]TGT   {0:"[#50ff50ff]PWR[#ffffffff]";"[#9fb0c0ff]PWR[#ffffffff]";"[#40e8e0ff]PWR[#ffffffff]"}   {1:"[#50ff50ff]IRST[#ffffffff]";"[#9fb0c0ff]IRST[#ffffffff]";"[#40e8e0ff]IRST[#ffffffff]"}  {2:"[#50ff50ff]NV[#ffffffff]";"";"[#40e8e0ff]NV[#ffffffff]"}    [#50ff50ff]TFLIR[#ffffffff]$&$PLUGIN_KAPHelmet:TgpOn PLUGIN_KAPHelmet:Irst PLUGIN_KAPHelmet:TgpNight
+ [#40e8e0ff]WIDE[#ffffffff]                    [#40e8e0ff]NARR[#ffffffff]
+
+            {0:"[#ff5a48ff]LASER[#ffffffff]";"";""}$&$PLUGIN_KAPHelmet:TgpLock
+          {0:"           ";"[#9fb0c0ff]NO BDARMORY[#ffffffff]";"[#ffd040ff]SENSOR OFF[#ffffffff] "}$&$PLUGIN_KAPHelmet:TgpOn
+
+
+
+
+
+
+
+         {0:"[#ffd040ff]GIMBAL LIMIT[#ffffffff]";"";""}$&$PLUGIN_KAPHelmet:TgpLimit
+
+ [#40e8e0ff]SLAVE[#ffffffff]      {0,5:SIP_5.1;"     "}{0:"m";" "}     [#40e8e0ff]AHEAD[#ffffffff]$&$PLUGIN_KAPHelmet:TgpRange
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

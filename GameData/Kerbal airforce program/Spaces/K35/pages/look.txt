@@ -1,0 +1,5 @@
+
+  {0,5:0}   {1:000} {2,6:0}$&$SURFSPEED HEADING ALTITUDE
+  M{0,4:0.00}      R{1,5:0}$&$SURFSPEEDMACH RADARALTOCEAN
+  G{0,4:0.0}      {1:SIP_6.1;" "}{1:"m";""}$&$GFORCE PLUGIN_KAPHelmet:TargetRange
+      {0:"PULL UP";"";""}$&$PLUGIN_KAPAlarm:PullUp

@@ -8,21 +8,26 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 The mod contains and adapts the following works:
 
-1. Aircraft models (Parts/K22, Parts/YF23)
+1. Aircraft models (Parts/K22, Parts/YF23, Parts/K35)
    "F-22 Raptor - Fighter Jet - Free" by bohmerang, CC BY-NC-SA 4.0
    https://sketchfab.com/3d-models/f-22-raptor-fighter-jet-free-508de5c48845456bb033fb267ebe1d1e
    "YF-23 Black Widow II - Fighter Jet - FREE" by bohmerang, CC BY-NC-SA 4.0
    https://sketchfab.com/3d-models/yf-23-black-widow-ii-fighter-jet-free-f61b51dbfb684db6acf14435bac8cd3c
+   "F-35 Lightning II - Fighter Jet - Free" by bohmerang, CC BY-NC-SA 4.0
+   https://sketchfab.com/3d-models/f-35-lightning-ii-fighter-jet-free-b1ab1c0090e34b0fbfe667e706023e6d
    Changes: scaled to Kerbal size, cut into separate parts, new weapons bays, gear wells, engine interiors, cockpits,
    control surface hinges, animations and colliders, new textures and markings.
+   The K-35A and K-35B are reshaped from the same model; lift fan, gun, probe, hook, EOTS and wing fold are new.
 
 2. Missile models and textures (Parts/Weapons/AIM-120D, Parts/Weapons/AIM-9X)
    from KerbalField by BahamutoD & Kerwis, CC BY-SA 4.0. These files stay under CC BY-SA 4.0,
    see Parts/Weapons/ATTRIBUTION_missiles.txt and LICENSE_missiles.txt.
 
-3. Afterburner effect (Parts/K22/k22_afterburner_template.cfg)
-   adapted from "stock-kerozine-afterburner" of Restock Waterfall Expansion / Stock Waterfall Effects
-   (AtomicTech, KnightofStJohn), CC BY-NC-SA 4.0. Changes are listed in the file.
+3. Engine effects (Parts/K22/k22_afterburner_template.cfg, Parts/K35/k35_afterburner_template.cfg, Parts/K35/k35_dry_template.cfg)
+   adapted from "stock-kerozine-afterburner" and "stock-kerozine-turbofan-2" of Restock Waterfall Expansion / Stock Waterfall Effects
+   (AtomicTech, KnightofStJohn), CC BY-NC-SA 4.0. Changes are listed in the files.
+
+The bombs (GBU-31, GBU-32, AGM-154, GBU-53/B), the BRU-61/A rack, the wing pylons and the lift fan sound were made for this mod.
 
 Sounds, fonts and effects of Squad, BDArmory, RasterPropMonitor, Waterfall and Restock Waterfall Expansion are only referenced,
 their files are not included.

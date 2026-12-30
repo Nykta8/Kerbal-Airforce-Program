@@ -1,0 +1,21 @@
+[#40e8e0ff]NAV   [#40e8e0ff]ORB   [#50ff50ff]TGT   [#40e8e0ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+ {0}$&$TARGETNAME
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]";"";"[#9fb0c0ff]NO RADAR LOCK[#ffffffff]"}$&$PLUGIN_KAPHelmet:Lock
+
+ [#9fb0c0ff]RANGE[#ffffffff]   {0:SIP_8.2;"----"}{0:"m";""}$&$PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]CLOSURE[#ffffffff] {1,6:0;-0;0}{0:" m/s";"";" m/s"}$&$TARGETEXISTS APPROACHSPEED
+ [#9fb0c0ff]ALT[#ffffffff]     {1:SIP_8.2}{0:"m";"";"m"}$&$TARGETEXISTS TARGETALTITUDE
+     [#40e8e0ff]RADAR / WEAPONS  >[#ffffffff]
+
+
+  [#40e8e0ff]PREV[#ffffffff]      [#40e8e0ff]NEXT[#ffffffff]     [#40e8e0ff]CLEAR[#ffffffff]
+
+
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]HDG [#50ff50ff]{1,8:000}[#9fb0c0ff][#ffffffff]$&$PLUGIN_KAPHelmet:Missiles HEADING
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]GS  [#ffffffff]{1,8:0}[#9fb0c0ff][#ffffffff]$&$PLUGIN_KAPHelmet:BayLeft HORZVELOCITY
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]LAT [#ffffffff]{1,8:0.00}[#9fb0c0ff][#ffffffff]$&$PLUGIN_KAPHelmet:BayRight LATITUDE
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}  [#9fb0c0ff]LON [#ffffffff]{1,8:0.00}[#9fb0c0ff][#ffffffff]$&$PLUGIN_KAPHelmet:Lock LONGITUDE
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1}$&$SYSR_25X137AMMO ORBITBODY
+[#40e8e0ff]     < WPN          NAV >     [#ffffffff]

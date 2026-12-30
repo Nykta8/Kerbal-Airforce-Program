@@ -1,0 +1,21 @@
+[#40e8e0ff]NAV   [#50ff50ff]ORB   [#40e8e0ff]TGT   [#40e8e0ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+ [#9fb0c0ff]BODY[#ffffffff]  {0}$&$ORBITBODY
+
+ [#9fb0c0ff]AP[#ffffffff] {0,9:SIP_7.2}m  {1:METhh:mm:ss}$&$APOAPSIS TIMETOAPSECS
+ [#9fb0c0ff]PE[#ffffffff] {0,9:SIP_7.2}m  {1:METhh:mm:ss}$&$PERIAPSIS TIMETOPESECS
+
+ [#9fb0c0ff]INCL   [#ffffffff]{0,9:0.00}[#9fb0c0ff]°[#ffffffff]$&$INCLINATION
+ [#9fb0c0ff]ECC    [#ffffffff]{0,9:0.000}[#ffffffff]$&$ECCENTRICITY
+ [#9fb0c0ff]PERIOD[#ffffffff] {0:METhh:mm:ss}$&$ORBPERIODSECS
+ [#9fb0c0ff]SPEED  [#ffffffff]{0,9:0}[#9fb0c0ff] m/s[#ffffffff]$&$ORBTSPEED
+
+ {0:"[#40e8e0ff]NODE dV[#ffffffff] ";"";""}{1:0;"";""}{0:" m/s";"";""}$&$MNODEEXISTS MNODEDV
+
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

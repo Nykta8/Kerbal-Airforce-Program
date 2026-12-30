@@ -1,0 +1,21 @@
+[#40e8e0ff]NAV   [#50ff50ff]ORB   [#40e8e0ff]TGT   [#40e8e0ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+ [#9fb0c0ff]BODY[#ffffffff]  {0}$&$ORBITBODY
+
+ [#9fb0c0ff]AP[#ffffffff] {0,9:SIP_7.2}m  {1:METhh:mm:ss}$&$APOAPSIS TIMETOAPSECS
+ [#9fb0c0ff]PE[#ffffffff] {0,9:SIP_7.2}m  {1:METhh:mm:ss}$&$PERIAPSIS TIMETOPESECS
+
+ [#9fb0c0ff]INCL   [#ffffffff]{0,9:0.00}[#9fb0c0ff]°[#ffffffff]$&$INCLINATION
+ [#9fb0c0ff]ECC    [#ffffffff]{0,9:0.000}[#ffffffff]$&$ECCENTRICITY
+ [#9fb0c0ff]PERIOD[#ffffffff] {0:METhh:mm:ss}$&$ORBPERIODSECS
+ [#9fb0c0ff]SPEED  [#ffffffff]{0,9:0}[#9fb0c0ff] m/s[#ffffffff]$&$ORBTSPEED
+
+ {0:"[#40e8e0ff]NODE dV[#ffffffff] ";"";""}{1:0;"";""}{0:" m/s";"";""}$&$MNODEEXISTS MNODEDV
+
+
+ [#9fb0c0ff]SPD [#50ff50ff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]THR [#50ff50ff]{1,8:P0}[#9fb0c0ff][#ffffffff]$&$SURFSPEED THROTTLE
+ [#9fb0c0ff]ALT [#50ff50ff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]KN  [#ffffffff]{1,8:0.0}[#9fb0c0ff][#ffffffff]$&$ALTITUDE THRUST
+ [#9fb0c0ff]HDG [#ffffffff]{0,8:000}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]EGT [#ffffffff]{1,8:0}[#9fb0c0ff][#ffffffff]$&$HEADING HOTTESTENGINETEMP
+ [#9fb0c0ff]M   [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FF  [#ffffffff]{1,8:0.00}[#9fb0c0ff][#ffffffff]$&$SURFSPEEDMACH CURRENTENGINEFUELFLOW
+ [#9fb0c0ff]G   [#ffffffff]{0,8:0.0}[#9fb0c0ff][#ffffffff]   {1:"[#ffd040ff]AFTERBURNER[#ffffffff] ";"            ";"[#9fb0c0ff]DRY[#ffffffff]         "}$&$GFORCE PLUGIN_KAPHelmet:Wet
+[#40e8e0ff]     < EFI          ENG >     [#ffffffff]

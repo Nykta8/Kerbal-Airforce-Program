@@ -1,0 +1,21 @@
+[#50ff50ff]NAV   [#40e8e0ff]ORB   [#40e8e0ff]TGT   [#40e8e0ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+
+
+
+
+
+
+
+
+            [#50ff50ff]{0:000}°[#ffffffff]$&$HEADING
+ [#9fb0c0ff]LAT[#ffffffff] {0:DMSdd+mm+ss+N}$&$LATITUDE
+ [#9fb0c0ff]LON[#ffffffff] {0:DMSdd+mm+ss+E}$&$LONGITUDE
+ {0}$&$BIOMENAME
+ [#9fb0c0ff]GS [#ffffffff]{0,5:0}[#9fb0c0ff] m/s[#ffffffff]  [#9fb0c0ff]VS [#ffffffff]{1,5:0}[#9fb0c0ff] m/s[#ffffffff]$&$HORZVELOCITY VERTSPEED
+ {0:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}  {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:TgpOn PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]FOV [#ffffffff]{0,7:0.0}[#9fb0c0ff]°[#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:TgpFov PLUGIN_KAPHelmet:TargetRange
+ {0:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}  [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:TgpLock APPROACHSPEED
+ {0,9:SIP_8.2;"   ----  "}{0:"m";" "}    $&$PLUGIN_KAPHelmet:TgpRange
+ {0:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "} $&$PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]    < TFLIR         TGT >     [#ffffffff]

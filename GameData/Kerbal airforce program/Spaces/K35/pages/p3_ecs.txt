@@ -1,0 +1,21 @@
+[#40e8e0ff]ENG   [#40e8e0ff]FUEL  [#50ff50ff]ECS               [#ffffffff]
+
+ [#9fb0c0ff]OUTSIDE   [#ffffffff]{0,7:0}[#9fb0c0ff]°[#ffffffff]$&$EXTERNALTEMPERATURE
+ [#9fb0c0ff]COCKPIT   [#ffffffff]{0,7:0}[#9fb0c0ff]°[#ffffffff]$&$PODTEMPERATURE
+ [#9fb0c0ff]SKIN      [#ffffffff]{0,7:0}[#9fb0c0ff]°[#ffffffff]$&$PODSKINTEMPERATURE
+ [#9fb0c0ff]PRESSURE  [#ffffffff]{0,7:0.0}[#9fb0c0ff] kPa[#ffffffff]$&$ATMPRESSURE
+
+ [#9fb0c0ff]BATTERY   [#50ff50ff]{0,7:0}[#ffffffff]$&$SYSR_ELECTRICCHARGE
+ [#9fb0c0ff]GENERATOR [#ffffffff]{0,7:0.0}[#ffffffff]$&$ELECOUTPUTALTERNATOR
+
+
+
+
+
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

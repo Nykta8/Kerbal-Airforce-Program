@@ -1,0 +1,21 @@
+[#40e8e0ff]NAV   [#40e8e0ff]ORB   [#40e8e0ff]TGT   [#50ff50ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+ {0:"[#40e8e0ff]LIFT SYSTEM[#ffffffff]   ";"[#40e8e0ff]ARRESTING HOOK[#ffffffff]";"[#40e8e0ff]LIFT SYSTEM[#ffffffff]   "}        AG 10$&$PLUGIN_KAPHelmet:Stovl
+   {0:"[#50ff50ff]STOVL MODE[#ffffffff]";"";"[#9fb0c0ff]NORMAL FLIGHT[#ffffffff]"}{1:"[#50ff50ff]DOWN[#ffffffff]";"";"[#9fb0c0ff]UP[#ffffffff]"}{2:"  [#ff5a48ff]TOO HEAVY[#ffffffff]";"";""}$&$PLUGIN_KAPHelmet:Stovl PLUGIN_KAPHelmet:HookDown PLUGIN_KAPHelmet:StovlHeavy
+   {0:"[#9fb0c0ff]DOORS[#ffffffff] "0"%";"";"[#9fb0c0ff]DOORS[#ffffffff] 0%"}{1:"    [#9fb0c0ff]NOZZLE[#ffffffff] "0"°";"";"    [#9fb0c0ff]NOZZLE[#ffffffff] 0°"}$&$PLUGIN_KAPHelmet:StovlDoors PLUGIN_KAPHelmet:StovlNozzle
+   {0:"[#9fb0c0ff]FAN[#ffffffff] "0" kN";"";"[#9fb0c0ff]FAN[#ffffffff] 0 kN"}{1:"    [#9fb0c0ff]AFT[#ffffffff] "0" kN";"";"    [#9fb0c0ff]AFT[#ffffffff] 0 kN"}$&$PLUGIN_KAPHelmet:StovlFan PLUGIN_KAPHelmet:StovlAft
+  {0:"[#9fb0c0ff]TOUCH: STOVL ON / OFF[#ffffffff]";"[#9fb0c0ff]TOUCH: HOOK DOWN / UP[#ffffffff]";"[#9fb0c0ff]TOUCH: STOVL ON / OFF[#ffffffff]"}$&$PLUGIN_KAPHelmet:Stovl
+ [#40e8e0ff]AIR REFUELING[#ffffffff]         AG 9
+   {0:"RECEPTACLE";"PROBE     "}  {1:"[#50ff50ff]CONTACT[#ffffffff]";"[#9fb0c0ff]STOWED[#ffffffff]";"[#ffd040ff]OUT[#ffffffff]"}$&$PLUGIN_KAPHelmet:AarBoom PLUGIN_KAPHelmet:AarState
+   [#9fb0c0ff]FUEL [#ffffffff]{0,6:P0}[#ffffffff]$&$SYSR_LIQUIDFUELPERCENT
+  {0:"[#9fb0c0ff]TOUCH: DOORS OPEN / CLOSE[#ffffffff]";"[#9fb0c0ff]TOUCH: PROBE OUT / IN[#ffffffff]"}$&$PLUGIN_KAPHelmet:AarBoom
+
+ [#9fb0c0ff]SPD [#ffffffff]{0,5:0}[#9fb0c0ff] m/s[#ffffffff]  [#9fb0c0ff]AOA [#ffffffff]{1,5:0.0}[#ffffffff]$&$SURFSPEED ANGLEOFATTACK
+ [#9fb0c0ff]VS  [#ffffffff]{0,5:0.0}[#9fb0c0ff] m/s[#ffffffff]  [#9fb0c0ff]RALT [#ffffffff]{1,5:0}[#9fb0c0ff] m[#ffffffff]$&$VERTSPEED RADARALTOCEAN
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]GEAR  [#ffffffff]{1:"[#50ff50ff]DOWN[#ffffffff]  ";"      ";"[#9fb0c0ff]UP[#ffffffff]    "}$&$PLUGIN_KAPHelmet:Missiles GEAR
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BRAKE [#ffffffff]{1:"[#ffd040ff]SET[#ffffffff]   ";"      ";"[#9fb0c0ff]REL[#ffffffff]   "}$&$PLUGIN_KAPHelmet:BayLeft BRAKES
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BAY L [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:BayRight PLUGIN_KAPHelmet:BayLeft
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}  [#9fb0c0ff]BAY R [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:Lock PLUGIN_KAPHelmet:BayRight
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]LTS   [#ffffffff]{1:"[#50ff50ff]ON[#ffffffff]    ";"      ";"[#9fb0c0ff]OFF[#ffffffff]   "}$&$SYSR_25X137AMMO LIGHTS
+[#40e8e0ff]     < WPN          GEAR >    [#ffffffff]

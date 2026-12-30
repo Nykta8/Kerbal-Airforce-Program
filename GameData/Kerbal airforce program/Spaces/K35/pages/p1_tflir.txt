@@ -1,0 +1,21 @@
+[#40e8e0ff]TGT   {0:"[#50ff50ff]PWR[#ffffffff]";"[#9fb0c0ff]PWR[#ffffffff]";"[#40e8e0ff]PWR[#ffffffff]"}   {1:"[#50ff50ff]IRST[#ffffffff]";"[#9fb0c0ff]IRST[#ffffffff]";"[#40e8e0ff]IRST[#ffffffff]"}  {2:"[#50ff50ff]NV[#ffffffff]";"";"[#40e8e0ff]NV[#ffffffff]"}    [#50ff50ff]TFLIR[#ffffffff]$&$PLUGIN_KAPHelmet:TgpOn PLUGIN_KAPHelmet:Irst PLUGIN_KAPHelmet:TgpNight
+ [#40e8e0ff]WIDE[#ffffffff]                    [#40e8e0ff]NARR[#ffffffff]
+
+            {0:"[#ff5a48ff]LASER[#ffffffff]";"";""}$&$PLUGIN_KAPHelmet:TgpLock
+          {0:"           ";"[#9fb0c0ff]NO BDARMORY[#ffffffff]";"[#ffd040ff]SENSOR OFF[#ffffffff] "}$&$PLUGIN_KAPHelmet:TgpOn
+
+
+
+
+
+
+
+         {0:"[#ffd040ff]GIMBAL LIMIT[#ffffffff]";"";""}$&$PLUGIN_KAPHelmet:TgpLimit
+
+ [#40e8e0ff]SLAVE[#ffffffff]      {0,5:SIP_5.1;"     "}{0:"m";" "}     [#40e8e0ff]AHEAD[#ffffffff]$&$PLUGIN_KAPHelmet:TgpRange
+ [#9fb0c0ff]SPD [#50ff50ff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]THR [#50ff50ff]{1,8:P0}[#9fb0c0ff][#ffffffff]$&$SURFSPEED THROTTLE
+ [#9fb0c0ff]ALT [#50ff50ff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]KN  [#ffffffff]{1,8:0.0}[#9fb0c0ff][#ffffffff]$&$ALTITUDE THRUST
+ [#9fb0c0ff]HDG [#ffffffff]{0,8:000}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]EGT [#ffffffff]{1,8:0}[#9fb0c0ff][#ffffffff]$&$HEADING HOTTESTENGINETEMP
+ [#9fb0c0ff]M   [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FF  [#ffffffff]{1,8:0.00}[#9fb0c0ff][#ffffffff]$&$SURFSPEEDMACH CURRENTENGINEFUELFLOW
+ [#9fb0c0ff]G   [#ffffffff]{0,8:0.0}[#9fb0c0ff][#ffffffff]   {1:"[#ffd040ff]AFTERBURNER[#ffffffff] ";"            ";"[#9fb0c0ff]DRY[#ffffffff]         "}$&$GFORCE PLUGIN_KAPHelmet:Wet
+[#40e8e0ff]     < EFI          ENG >     [#ffffffff]

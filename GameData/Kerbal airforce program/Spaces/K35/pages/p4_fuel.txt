@@ -1,0 +1,21 @@
+[#40e8e0ff]ENG   [#50ff50ff]FUEL  [#40e8e0ff]ECS               [#ffffffff]
+
+  [#9fb0c0ff]INTERNAL FUEL[#ffffffff]   [#50ff50ff]{0,6:0}[#ffffffff]$&$SYSR_LIQUIDFUEL
+
+
+  [#9fb0c0ff]BINGO[#ffffffff]     {0:"[#ff5a48ff]FUEL LOW[#ffffffff]";"        ";"        "}$&$CUSTOM_K35_FUELLOW
+
+  [#9fb0c0ff]BATTERY[#ffffffff]          {0,6:P0}$&$SYSR_ELECTRICCHARGEPERCENT
+
+
+
+ [#9fb0c0ff]REMAIN  [#50ff50ff]{0,7:P0}[#ffffffff]$&$SYSR_LIQUIDFUELPERCENT
+ [#9fb0c0ff]MAX     [#ffffffff]{0,7:0}[#ffffffff]$&$SYSR_LIQUIDFUELMAX
+ [#9fb0c0ff]FLOW    [#ffffffff]{0,7:0.00}[#ffffffff]$&$CURRENTENGINEFUELFLOW
+ [#9fb0c0ff]MASS    [#ffffffff]{0,7:0.00}[#9fb0c0ff] t[#ffffffff]$&$MASSWET
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

@@ -1,0 +1,30 @@
+
+
+
+                            [@x8][@y2]{0:000}$&$HEADING
+
+
+
+
+
+
+
+
+       {0,5:0}                                   {1,6:0}$&$SURFSPEED ALTITUDE
+
+       M {0,4:0.00}                                  R{1,5:0}$&$SURFSPEEDMACH RADARALTOCEAN
+       G {0,4:0.0}                                  V{1,5:0}$&$GFORCE VERTSPEED
+       A {0,4:0.0}$&$ANGLEOFATTACK
+
+       {0:"GEAR  ";"      ";"      "}                                  {1:"BRK   ";"      ";"      "}$&$GEAR BRAKES
+
+                          {0:"PULL UP";"";""}$&$PLUGIN_KAPAlarm:PullUp
+
+       T {0,4:P0}                                  F {1,4:P0}$&$THROTTLE SYSR_LIQUIDFUELPERCENT
+       {0:"BAY OPEN";"        ";"        "}                                {1:SIP_8.2;" "}{1:"m";""}$&$CUSTOM_K35_BAY PLUGIN_KAPHelmet:TargetRange
+
+       {0,-8:"GUN "0;"";""}$&$SYSR_25X137AMMO
+       {0,-8:"FLR "0;"";""}$&$SYSR_CMFLARE
+       {0,-8:"CHF "0;"";""}$&$SYSR_CMCHAFF
+
+

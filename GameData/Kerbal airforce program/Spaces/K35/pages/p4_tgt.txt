@@ -1,0 +1,21 @@
+[#40e8e0ff]NAV   [#40e8e0ff]ORB   [#50ff50ff]TGT   [#40e8e0ff]HOOK  [#40e8e0ff]TFLIR [#ffffffff]
+
+ {0}$&$TARGETNAME
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]";"";"[#9fb0c0ff]NO RADAR LOCK[#ffffffff]"}$&$PLUGIN_KAPHelmet:Lock
+
+ [#9fb0c0ff]RANGE[#ffffffff]   {0:SIP_8.2;"----"}{0:"m";""}$&$PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]CLOSURE[#ffffffff] {1,6:0;-0;0}{0:" m/s";"";" m/s"}$&$TARGETEXISTS APPROACHSPEED
+ [#9fb0c0ff]ALT[#ffffffff]     {1:SIP_8.2}{0:"m";"";"m"}$&$TARGETEXISTS TARGETALTITUDE
+     [#40e8e0ff]RADAR / WEAPONS  >[#ffffffff]
+
+
+  [#40e8e0ff]PREV[#ffffffff]      [#40e8e0ff]NEXT[#ffffffff]     [#40e8e0ff]CLEAR[#ffffffff]
+
+
+
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

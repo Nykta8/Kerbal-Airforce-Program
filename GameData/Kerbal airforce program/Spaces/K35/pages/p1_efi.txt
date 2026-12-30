@@ -1,0 +1,21 @@
+
+             [@x8]{0:000}$&$HEADING
+
+
+[#40e8e0ff]SPD[#ffffffff]                       [#40e8e0ff]ALT[#ffffffff]
+[#50ff50ff]{0,5:0}[#ffffffff]                   [#50ff50ff]{1,6:0}[#ffffffff]$&$SURFSPEED ALTITUDE
+[#9fb0c0ff]m/s[#ffffffff]                         [#9fb0c0ff]m[#ffffffff]
+
+[#40e8e0ff]M[#ffffffff]{0,4:0.00}                   [#40e8e0ff]R[#ffffffff]{1,5:0}$&$SURFSPEEDMACH RADARALTOCEAN
+
+[#40e8e0ff]G[#ffffffff]{0,4:0.0}                   [#40e8e0ff]V[#ffffffff]{1,5:0}$&$GFORCE VERTSPEED
+
+[#40e8e0ff]A[#ffffffff]{0,4:0.0}                   [#40e8e0ff]T[#ffffffff]{1,5:P0}$&$ANGLEOFATTACK THROTTLE
+
+{0:" [#50ff50ff]GEAR[#ffffffff]";"     ";"     "}                    {1:"  [#ffd040ff]BRK[#ffffffff]";"     ";"     "}$&$GEAR BRAKES
+ [#9fb0c0ff]THR [#50ff50ff]{0,8:P0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]LF  [#50ff50ff]{1,8:0}[#9fb0c0ff][#ffffffff]$&$THROTTLE SYSR_LIQUIDFUEL
+ [#9fb0c0ff]KN  [#ffffffff]{0,8:0.0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]LEFT[#ffffffff]{1,8:P0}[#9fb0c0ff][#ffffffff]$&$THRUST SYSR_LIQUIDFUELPERCENT
+ [#9fb0c0ff]EGT [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FLOW[#ffffffff]{1,8:0.00}[#9fb0c0ff][#ffffffff]$&$HOTTESTENGINETEMP CURRENTENGINEFUELFLOW
+ [#9fb0c0ff]FF  [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]ELEC[#ffffffff]{1,8:P0}[#9fb0c0ff][#ffffffff]$&$CURRENTENGINEFUELFLOW SYSR_ELECTRICCHARGEPERCENT
+ {0:"[#ffd040ff]AFTERBURNER[#ffffffff] ";"            ";"[#9fb0c0ff]DRY[#ffffffff]         "}   {1:"[#ff5a48ff]FUEL LOW[#ffffffff]    ";"            ";"            "}$&$PLUGIN_KAPHelmet:Wet CUSTOM_K35_FUELLOW
+[#40e8e0ff]     < ENG          FUEL >    [#ffffffff]

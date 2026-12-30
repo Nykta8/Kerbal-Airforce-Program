@@ -1,0 +1,21 @@
+[#50ff50ff]ICAWS       [#40e8e0ff]PHM               [#ffffffff]
+
+ {0:"[#ff5a48ff]PULL UP[#ffffffff]";"";"[#9fb0c0ff]TERRAIN        OK[#ffffffff]"}$&$PLUGIN_KAPAlarm:PullUp
+ {0:"[#ff5a48ff]ENGINE OVERHEAT[#ffffffff]";"";"[#9fb0c0ff]ENGINE TEMP    OK[#ffffffff]"}$&$ENGINEOVERHEATALARM
+ {0:"[#ff5a48ff]FLAMEOUT[#ffffffff]";"";"[#9fb0c0ff]COMBUSTION     OK[#ffffffff]"}$&$ENGINEFLAMEOUTALARM
+ {0:"[#ffd040ff]FUEL LOW[#ffffffff]";"";"[#9fb0c0ff]FUEL           OK[#ffffffff]"}$&$CUSTOM_K35_FUELLOW
+ {0:"[#ffd040ff]BATTERY LOW[#ffffffff]";"";"[#9fb0c0ff]ELECTRICAL     OK[#ffffffff]"}$&$CUSTOM_K35_BATT
+ {0:"[#ffd040ff]CHECK GEAR[#ffffffff]";"";"[#9fb0c0ff]GEAR           OK[#ffffffff]"}$&$GEARALARM
+ {0:"[#ff5a48ff]TUMBLING[#ffffffff]";"";"[#9fb0c0ff]FLIGHT CONTROL OK[#ffffffff]"}$&$TUMBLEALARM
+ {0:"[#ffd040ff]RADAR SIGNATURE[#ffffffff]";"";"[#9fb0c0ff]LOW OBSERVABLE OK[#ffffffff]"}$&$PLUGIN_KAPHelmet:RcsHigh
+
+ [#9fb0c0ff]HOTTEST PART[#ffffffff]
+ {0}$&$HOTTESTPARTNAME
+ {0:0}° / {1:0}°$&$HOTTESTPARTTEMP HOTTESTPARTMAXTEMP
+
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

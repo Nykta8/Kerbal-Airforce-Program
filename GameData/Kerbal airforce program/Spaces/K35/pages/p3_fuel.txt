@@ -1,0 +1,21 @@
+[#40e8e0ff]ENG   [#50ff50ff]FUEL  [#40e8e0ff]ECS               [#ffffffff]
+
+  [#9fb0c0ff]INTERNAL FUEL[#ffffffff]   [#50ff50ff]{0,6:0}[#ffffffff]$&$SYSR_LIQUIDFUEL
+
+
+  [#9fb0c0ff]BINGO[#ffffffff]     {0:"[#ff5a48ff]FUEL LOW[#ffffffff]";"        ";"        "}$&$CUSTOM_K35_FUELLOW
+
+  [#9fb0c0ff]BATTERY[#ffffffff]          {0,6:P0}$&$SYSR_ELECTRICCHARGEPERCENT
+
+
+
+ [#9fb0c0ff]REMAIN  [#50ff50ff]{0,7:P0}[#ffffffff]$&$SYSR_LIQUIDFUELPERCENT
+ [#9fb0c0ff]MAX     [#ffffffff]{0,7:0}[#ffffffff]$&$SYSR_LIQUIDFUELMAX
+ [#9fb0c0ff]FLOW    [#ffffffff]{0,7:0.00}[#ffffffff]$&$CURRENTENGINEFUELFLOW
+ [#9fb0c0ff]MASS    [#ffffffff]{0,7:0.00}[#9fb0c0ff] t[#ffffffff]$&$MASSWET
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

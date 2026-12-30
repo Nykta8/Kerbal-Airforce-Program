@@ -1,0 +1,21 @@
+[#50ff50ff]ALT                           [#ffffffff]
+
+ [#9fb0c0ff]ALT      [#50ff50ff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$ALTITUDE
+ [#9fb0c0ff]RADAR    [#ffffffff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$RADARALTOCEAN
+ [#9fb0c0ff]TERRAIN  [#ffffffff]{0,8:0}[#9fb0c0ff] m[#ffffffff]$&$TERRAINHEIGHT
+ [#9fb0c0ff]VERT     [#ffffffff]{0,8:0.0}[#9fb0c0ff] m/s[#ffffffff]$&$VERTSPEED
+
+ [#9fb0c0ff]PRESSURE [#ffffffff]{0,8:0.0}[#9fb0c0ff] kPa[#ffffffff]$&$ATMPRESSURE
+ [#9fb0c0ff]DENSITY  [#ffffffff]{0,8:0.000}[#ffffffff]$&$ATMDENSITY
+ [#9fb0c0ff]TAS      [#ffffffff]{0,8:0}[#9fb0c0ff] m/s[#ffffffff]$&$SURFSPEED
+
+ {0:"[#ff5a48ff]PULL UP[#ffffffff]";"";"[#50ff50ff]GCAS CLEAR[#ffffffff]"}$&$PLUGIN_KAPAlarm:PullUp
+
+
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        {1:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}$&$PLUGIN_KAPHelmet:Missiles PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:TargetRange
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]VC[#ffffffff]{1,8:0;-0;0}  $&$PLUGIN_KAPHelmet:BayRight APPROACHSPEED
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "} $&$PLUGIN_KAPHelmet:Lock
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]       $&$SYSR_25X137AMMO
+[#40e8e0ff]     < WPN          TGT >     [#ffffffff]

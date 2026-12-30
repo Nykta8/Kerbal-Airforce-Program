@@ -1,0 +1,21 @@
+[#50ff50ff]COMM                          [#ffffffff]
+
+ [#40e8e0ff]COMMNET[#ffffffff]
+ {0:"[#50ff50ff]LINKED[#ffffffff]";"";"[#ff5a48ff]NO LINK[#ffffffff]"}        {1,6:P0}$&$COMMNETCONNECTED COMMNETSIGNALSTRENGTH
+
+ [#40e8e0ff]MISSION TIME[#ffffffff]
+ {0:METyy:ddd:hh:mm:ss}$&$METSECS
+
+ [#40e8e0ff]UNIVERSAL TIME[#ffffffff]
+ {0:KDTyy:ddd:hh:mm:ss}$&$UTSECS
+
+ [#40e8e0ff]PILOT[#ffffffff]
+ {0}$&$CREW_0_FULL
+
+
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

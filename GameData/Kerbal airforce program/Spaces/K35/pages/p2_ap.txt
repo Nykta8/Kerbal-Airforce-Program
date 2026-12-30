@@ -1,0 +1,21 @@
+[#50ff50ff]SAS                           [#ffffffff]
+
+   [#40e8e0ff]SAS[#ffffffff]       [#40e8e0ff]RCS[#ffffffff]      [#40e8e0ff]FINE[#ffffffff]
+   {0:"[#50ff50ff]ON [#ffffffff]";"";"[#9fb0c0ff]OFF[#ffffffff]"}       {1:"[#50ff50ff]ON [#ffffffff]";"";"[#9fb0c0ff]OFF[#ffffffff]"}      {2:"[#50ff50ff]ON [#ffffffff]";"";"[#9fb0c0ff]OFF[#ffffffff]"}$&$SAS RCS PRECISIONCONTROL
+
+
+  {0:"[#50ff50ff]STAB[#ffffffff]";"";"[#40e8e0ff]STAB[#ffffffff]"}     {1:"[#50ff50ff]PROG[#ffffffff]";"[#40e8e0ff]PROG[#ffffffff]";"[#40e8e0ff]PROG[#ffffffff]"}      {2:"[#40e8e0ff]RETR[#ffffffff]";"[#50ff50ff]RETR[#ffffffff]";"[#40e8e0ff]RETR[#ffffffff]"}$&$SASMODESTABILITY SASMODEPROGRADE SASMODEPROGRADE
+  [#9fb0c0ff]HOLD     RADE      OGRD[#ffffffff]
+
+
+  {0:"[#50ff50ff]NORM[#ffffffff]";"[#40e8e0ff]NORM[#ffffffff]";"[#40e8e0ff]NORM[#ffffffff]"}     {1:"[#50ff50ff]RAD[#ffffffff]";"[#40e8e0ff]RAD[#ffffffff]";"[#40e8e0ff]RAD[#ffffffff]"}       {2:"[#50ff50ff]TGT[#ffffffff]";"[#40e8e0ff]TGT[#ffffffff]";"[#40e8e0ff]TGT[#ffffffff]"}$&$SASMODENORMAL SASMODERADIAL SASMODETARGET
+  [#9fb0c0ff]AL       OUT       HOLD[#ffffffff]
+
+ [#9fb0c0ff]PITCH[#ffffffff]{0,6:0.0}[#ffffffff]  [#9fb0c0ff]ROLL [#ffffffff]{1,6:0.0}[#ffffffff]$&$PITCH ROLL
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]GEAR  [#ffffffff]{1:"[#50ff50ff]DOWN[#ffffffff]  ";"      ";"[#9fb0c0ff]UP[#ffffffff]    "}$&$PLUGIN_KAPHelmet:Missiles GEAR
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BRAKE [#ffffffff]{1:"[#ffd040ff]SET[#ffffffff]   ";"      ";"[#9fb0c0ff]REL[#ffffffff]   "}$&$PLUGIN_KAPHelmet:BayLeft BRAKES
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BAY L [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:BayRight PLUGIN_KAPHelmet:BayLeft
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}  [#9fb0c0ff]BAY R [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:Lock PLUGIN_KAPHelmet:BayRight
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]LTS   [#ffffffff]{1:"[#50ff50ff]ON[#ffffffff]    ";"      ";"[#9fb0c0ff]OFF[#ffffffff]   "}$&$SYSR_25X137AMMO LIGHTS
+[#40e8e0ff]     < WPN          GEAR >    [#ffffffff]

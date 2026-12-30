@@ -1,0 +1,21 @@
+[#50ff50ff]ENG   [#40e8e0ff]FUEL  [#40e8e0ff]ECS               [#ffffffff]
+
+   [#9fb0c0ff]THR[#ffffffff]     [#9fb0c0ff]N[#ffffffff]      [#9fb0c0ff]EGT[#ffffffff]    [#9fb0c0ff]FF[#ffffffff]
+
+
+
+
+
+
+  {0,5:P0}   {1,5:P0}  {2,5:0}° {3,5:0.0}$&$THROTTLE EFFECTIVETHROTTLE HOTTESTENGINETEMP CURRENTENGINEFUELFLOW
+
+ [#9fb0c0ff]THRUST  [#50ff50ff]{0,7:0.0}[#9fb0c0ff] kN[#ffffffff]  {1:"[#ffd040ff]A/B[#ffffffff]   ";"      ";"[#9fb0c0ff]DRY[#ffffffff]   "}$&$THRUST PLUGIN_KAPHelmet:Wet
+ [#9fb0c0ff]T/W     [#ffffffff]{0,7:0.00}[#ffffffff]     {1:"     [#50ff50ff]RUN[#ffffffff]";"        ";"[#ff5a48ff]SHUTDOWN[#ffffffff]"}$&$TWR PLUGIN_KAPHelmet:Engines
+ [#9fb0c0ff]AIR     [#ffffffff]{0,7:0.0}[#ffffffff]     {1:"[#ff5a48ff]FLAMEOUT[#ffffffff]";"";""}$&$CURRENTINTAKEAIRFLOW ENGINEFLAMEOUTALARM
+ [#9fb0c0ff]ISP     [#ffffffff]{0,7:0}[#9fb0c0ff] s[#ffffffff]$&$REALISP
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]

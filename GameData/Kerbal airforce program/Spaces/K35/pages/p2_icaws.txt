@@ -1,0 +1,21 @@
+[#50ff50ff]ICAWS       [#40e8e0ff]PHM               [#ffffffff]
+
+ {0:"[#ff5a48ff]PULL UP[#ffffffff]";"";"[#9fb0c0ff]TERRAIN        OK[#ffffffff]"}$&$PLUGIN_KAPAlarm:PullUp
+ {0:"[#ff5a48ff]ENGINE OVERHEAT[#ffffffff]";"";"[#9fb0c0ff]ENGINE TEMP    OK[#ffffffff]"}$&$ENGINEOVERHEATALARM
+ {0:"[#ff5a48ff]FLAMEOUT[#ffffffff]";"";"[#9fb0c0ff]COMBUSTION     OK[#ffffffff]"}$&$ENGINEFLAMEOUTALARM
+ {0:"[#ffd040ff]FUEL LOW[#ffffffff]";"";"[#9fb0c0ff]FUEL           OK[#ffffffff]"}$&$CUSTOM_K35_FUELLOW
+ {0:"[#ffd040ff]BATTERY LOW[#ffffffff]";"";"[#9fb0c0ff]ELECTRICAL     OK[#ffffffff]"}$&$CUSTOM_K35_BATT
+ {0:"[#ffd040ff]CHECK GEAR[#ffffffff]";"";"[#9fb0c0ff]GEAR           OK[#ffffffff]"}$&$GEARALARM
+ {0:"[#ff5a48ff]TUMBLING[#ffffffff]";"";"[#9fb0c0ff]FLIGHT CONTROL OK[#ffffffff]"}$&$TUMBLEALARM
+ {0:"[#ffd040ff]RADAR SIGNATURE[#ffffffff]";"";"[#9fb0c0ff]LOW OBSERVABLE OK[#ffffffff]"}$&$PLUGIN_KAPHelmet:RcsHigh
+
+ [#9fb0c0ff]HOTTEST PART[#ffffffff]
+ {0}$&$HOTTESTPARTNAME
+ {0:0}° / {1:0}°$&$HOTTESTPARTTEMP HOTTESTPARTMAXTEMP
+
+ [#9fb0c0ff]MSL[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]GEAR  [#ffffffff]{1:"[#50ff50ff]DOWN[#ffffffff]  ";"      ";"[#9fb0c0ff]UP[#ffffffff]    "}$&$PLUGIN_KAPHelmet:Missiles GEAR
+ [#9fb0c0ff]BAY L [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BRAKE [#ffffffff]{1:"[#ffd040ff]SET[#ffffffff]   ";"      ";"[#9fb0c0ff]REL[#ffffffff]   "}$&$PLUGIN_KAPHelmet:BayLeft BRAKES
+ [#9fb0c0ff]BAY R [#ffffffff]{0:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}   [#9fb0c0ff]BAY L [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:BayRight PLUGIN_KAPHelmet:BayLeft
+ {0:"[#50ff50ff]RADAR LOCK[#ffffffff]   ";"             ";"[#9fb0c0ff]NO LOCK[#ffffffff]      "}  [#9fb0c0ff]BAY R [#ffffffff]{1:"[#ff5a48ff]OPEN[#ffffffff]  ";"      ";"[#9fb0c0ff]CLSD[#ffffffff]  "}$&$PLUGIN_KAPHelmet:Lock PLUGIN_KAPHelmet:BayRight
+ [#9fb0c0ff]GUN[#ffffffff] [#50ff50ff]{0,3:0}[#ffffffff]        [#9fb0c0ff]LTS   [#ffffffff]{1:"[#50ff50ff]ON[#ffffffff]    ";"      ";"[#9fb0c0ff]OFF[#ffffffff]   "}$&$SYSR_25X137AMMO LIGHTS
+[#40e8e0ff]     < WPN          GEAR >    [#ffffffff]

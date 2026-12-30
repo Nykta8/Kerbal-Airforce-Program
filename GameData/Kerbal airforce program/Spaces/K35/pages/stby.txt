@@ -1,0 +1,10 @@
+[#50ff50ff]{0,5:0}[#ffffffff]     [@x8]{1:000}[@x-8]     [#50ff50ff]{2,6:0}[#ffffffff]$&$SURFSPEED HEADING ALTITUDE
+
+
+
+
+
+
+
+M{0,4:0.00}             {1,6:0}$&$SURFSPEEDMACH VERTSPEED
+G{0,4:0.0}             R{1,5:0}$&$GFORCE RADARALTOCEAN

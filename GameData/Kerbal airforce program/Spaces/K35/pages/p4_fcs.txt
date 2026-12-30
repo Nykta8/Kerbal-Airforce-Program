@@ -1,0 +1,21 @@
+[#50ff50ff]GEAR  [#40e8e0ff]BAYS  [#40e8e0ff]LTS               [#ffffffff]
+ [#9fb0c0ff]BAY L[#ffffffff]                  [#9fb0c0ff]BAY R[#ffffffff]
+ {0:"[#ff5a48ff]OPEN[#ffffffff] ";"[#9fb0c0ff]NONE[#ffffffff] ";"[#50ff50ff]CLSD[#ffffffff] "}                  {1:"[#ff5a48ff]OPEN[#ffffffff] ";"[#9fb0c0ff]NONE[#ffffffff] ";"[#50ff50ff]CLSD[#ffffffff] "}$&$PLUGIN_KAPHelmet:BayLeft PLUGIN_KAPHelmet:BayRight
+
+
+
+
+
+
+
+
+ [#40e8e0ff]GEAR[#ffffffff]     [#40e8e0ff]BRAKE[#ffffffff]     [#40e8e0ff]LIGHTS[#ffffffff]
+ {0:"[#50ff50ff]DOWN[#ffffffff]";"";"[#9fb0c0ff]UP  [#ffffffff]"}     {1:"[#50ff50ff]SET [#ffffffff]";"";"[#9fb0c0ff]REL [#ffffffff]"}      {2:"[#50ff50ff]ON [#ffffffff]";"";"[#9fb0c0ff]OFF[#ffffffff]"}$&$GEAR BRAKES LIGHTS
+
+
+ [#9fb0c0ff]HDG [#50ff50ff]{0,8:000}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]TFLIR ON[#ffffffff]     ";"[#9fb0c0ff]NOT FITTED[#ffffffff]   ";"[#9fb0c0ff]TFLIR OFF[#ffffffff]    "}$&$HEADING PLUGIN_KAPHelmet:TgpOn
+ [#9fb0c0ff]GS  [#ffffffff]{0,8:0}[#9fb0c0ff][#ffffffff]   [#9fb0c0ff]FOV [#ffffffff]{1,7:0.0}[#9fb0c0ff]°[#ffffffff]$&$HORZVELOCITY PLUGIN_KAPHelmet:TgpFov
+ [#9fb0c0ff]LAT [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1:"[#50ff50ff]POINT TRACK[#ffffffff]  ";"             ";"[#9fb0c0ff]NO TRACK[#ffffffff]     "}$&$LATITUDE PLUGIN_KAPHelmet:TgpLock
+ [#9fb0c0ff]LON [#ffffffff]{0,8:0.00}[#9fb0c0ff][#ffffffff]   {1,9:SIP_8.2;"   ----  "}{1:"m";" "}   $&$LONGITUDE PLUGIN_KAPHelmet:TgpRange
+ {0}          {1:"[#50ff50ff]IRST ON[#ffffffff]      ";"[#9fb0c0ff]NO IRST[#ffffffff]      ";"[#9fb0c0ff]IRST OFF[#ffffffff]     "}$&$ORBITBODY PLUGIN_KAPHelmet:Irst
+[#40e8e0ff]     < NAV         TFLIR >    [#ffffffff]
